@@ -1,0 +1,5 @@
+1.1.0
+348232db0a8d94a5dc567278cabc45a2047f7118c30bf0df62603781e4400343
+- Ảnh nét cao cỡ Full HD
+- Nút chia sẻ
+- Tự cập nhật

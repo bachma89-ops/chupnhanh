@@ -1,5 +1,4 @@
-1.1.0
-348232db0a8d94a5dc567278cabc45a2047f7118c30bf0df62603781e4400343
-- Ảnh nét cao cỡ Full HD
-- Nút chia sẻ
-- Tự cập nhật
+1.2.0
+a339e6fe537753baadd78fcfb3c5b06c2b01f5e69c52c290096507e8f381cde4
+- Nhận tin nhắn của bố mẹ qua Zalo, hiện kín màn hình máy con
+- Nút Đồng ý và Tắt máy tính

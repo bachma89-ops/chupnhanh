@@ -1,5 +1,4 @@
-1.5.0
-d5f69d69b4bb0a49e91126d82486e9353ccb865eb206ea9fe642de29d1d86083
-- Ô việc cần làm luôn nổi trên màn hình, tích xong là báo cho người giao
-- Nói chuyện với bố mẹ ngay trong ô
-- Lệnh mới: /giaoviec, /chupanh. Nhắn / để xem các lệnh
+1.5.1
+6ddcfe0eae395888dfe1774367f0fe951071ab9e1c29470a7abc399dd4bf2d8b
+- Sửa lỗi "Không ghi được vào thư mục chứa ứng dụng" khi cập nhật
+- Ô việc cần làm, nói chuyện với bố mẹ, lệnh /giaoviec và /chupanh

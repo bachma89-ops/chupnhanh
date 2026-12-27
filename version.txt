@@ -1,4 +1,4 @@
-1.5.1
-6ddcfe0eae395888dfe1774367f0fe951071ab9e1c29470a7abc399dd4bf2d8b
-- Sửa lỗi "Không ghi được vào thư mục chứa ứng dụng" khi cập nhật
-- Ô việc cần làm, nói chuyện với bố mẹ, lệnh /giaoviec và /chupanh
+1.5.2
+334ce8453d98e447c3664360e30b5cad9ca312567e82d5b845fdc08608b87f24
+- Sửa lỗi bản cũ chạy ngầm nhận mất tin nhắn của bố mẹ
+- Nhắn /chupnhanh cũng được như /chupanh

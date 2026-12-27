@@ -1,4 +1,5 @@
-1.5.3
-f1da5c02197c69d8b1c9ee24671d7e8e4e598e761a9562b876ebc46a5407b75e
+1.5.4
+4f8f89646d296656ce729a0ad050f826aa7c9ec73993fb4844cc45f56c192dd0
+- Nhắn / cho bot rồi chọn số, không cần nhớ lệnh
 - Đổi tài khoản Windows là tài khoản cũ ngừng nhận tin, bot báo đang dùng tài khoản nào
 - Việc đã tích xong không bỏ tích được, tự mất sau 5 giây

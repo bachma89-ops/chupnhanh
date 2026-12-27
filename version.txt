@@ -1,5 +1,7 @@
-1.5.4
-4f8f89646d296656ce729a0ad050f826aa7c9ec73993fb4844cc45f56c192dd0
+1.5.5
+2efc91ff25a597ef37316c772c9121d00db994122b69c030a18408a2c92f9e86
+- Tin hiện được thì bot không báo nữa
+- Bot báo khi máy tắt, đăng xuất, hoặc vừa kết nối lại
 - Nhắn / cho bot rồi chọn số, không cần nhớ lệnh
-- Đổi tài khoản Windows là tài khoản cũ ngừng nhận tin, bot báo đang dùng tài khoản nào
-- Việc đã tích xong không bỏ tích được, tự mất sau 5 giây
+- Việc đã tích xong tự mất sau 5 giây
+- Đổi tài khoản Windows là tài khoản cũ ngừng nhận tin

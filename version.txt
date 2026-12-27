@@ -1,3 +1,4 @@
-1.5.7
-a48bb78a9095c9d8e677e4524b5a02e60a15d1e3d752b3587429b78fd0edb421
-- Lệnh "Tắt máy:" để tắt máy từ xa, đếm ngược 20 giây, người đang dùng máy hủy được
+1.6.0
+36aa9d1f6d01c5eedcb1a0230068b6c28dd7e1a11c4220587853f2382d7c50d2
+- Ảnh bố mẹ gửi qua Zalo hiện ngay trên máy con, lưu vào D:\ChupNhanh
+- Nút Gửi file: con gửi file từ máy cho bố mẹ

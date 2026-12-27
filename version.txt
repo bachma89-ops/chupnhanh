@@ -1,7 +1,4 @@
-1.5.5
-2efc91ff25a597ef37316c772c9121d00db994122b69c030a18408a2c92f9e86
-- Tin hiện được thì bot không báo nữa
-- Bot báo khi máy tắt, đăng xuất, hoặc vừa kết nối lại
-- Nhắn / cho bot rồi chọn số, không cần nhớ lệnh
-- Việc đã tích xong tự mất sau 5 giây
-- Đổi tài khoản Windows là tài khoản cũ ngừng nhận tin
+1.5.6
+b6e5a97ea3e3faf7802ab339db571eeb295c3a77a3e8ff36f5a16be38a4a60dc
+- Ra lệnh bằng câu có dấu hai chấm: "Giao việc:", "Chụp ảnh:", "Thêm mẹ:"
+- Tin không có các câu đó là nói chuyện bình thường

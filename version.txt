@@ -1,4 +1,5 @@
-1.4.0
-52c0ad9dc892623e4ac2fe62f4cbdcbd3247e210a11da01132e85b6dc1fd9ef5
-- Con bấm Đồng ý hoặc Tắt máy tính thì ảnh màn hình được gửi cho người nhắn
-- Thông báo ghi rõ điều này cho con biết
+1.5.0
+d5f69d69b4bb0a49e91126d82486e9353ccb865eb206ea9fe642de29d1d86083
+- Ô việc cần làm luôn nổi trên màn hình, tích xong là báo cho người giao
+- Nói chuyện với bố mẹ ngay trong ô
+- Lệnh mới: /giaoviec, /chupanh. Nhắn / để xem các lệnh

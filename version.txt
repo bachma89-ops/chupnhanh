@@ -1,4 +1,4 @@
-1.5.2
-334ce8453d98e447c3664360e30b5cad9ca312567e82d5b845fdc08608b87f24
-- Sửa lỗi bản cũ chạy ngầm nhận mất tin nhắn của bố mẹ
-- Nhắn /chupnhanh cũng được như /chupanh
+1.5.3
+f1da5c02197c69d8b1c9ee24671d7e8e4e598e761a9562b876ebc46a5407b75e
+- Đổi tài khoản Windows là tài khoản cũ ngừng nhận tin, bot báo đang dùng tài khoản nào
+- Việc đã tích xong không bỏ tích được, tự mất sau 5 giây

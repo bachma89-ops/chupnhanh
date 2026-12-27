@@ -1,4 +1,3 @@
-1.5.6
-b6e5a97ea3e3faf7802ab339db571eeb295c3a77a3e8ff36f5a16be38a4a60dc
-- Ra lệnh bằng câu có dấu hai chấm: "Giao việc:", "Chụp ảnh:", "Thêm mẹ:"
-- Tin không có các câu đó là nói chuyện bình thường
+1.5.7
+a48bb78a9095c9d8e677e4524b5a02e60a15d1e3d752b3587429b78fd0edb421
+- Lệnh "Tắt máy:" để tắt máy từ xa, đếm ngược 20 giây, người đang dùng máy hủy được

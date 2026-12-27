@@ -1,4 +1,5 @@
-1.6.0
-36aa9d1f6d01c5eedcb1a0230068b6c28dd7e1a11c4220587853f2382d7c50d2
-- Ảnh bố mẹ gửi qua Zalo hiện ngay trên máy con, lưu vào D:\ChupNhanh
-- Nút Gửi file: con gửi file từ máy cho bố mẹ
+1.7.0
+afc906fcb4979300068d2f4af707bd3e81c93ab3e35ac4568b6d0935431f7a44
+- Dọn dẹp máy tính: tìm file rác, tìm file giống hệt nhau, chuyển bản thừa (hoàn tác được) hoặc gộp mỗi file một bản.
+- Tìm file đã bị xóa: chọn ổ cứng, USB hoặc thẻ nhớ; quét nhanh, quét sâu, ghép ảnh và video bị phân mảnh, xem trước ảnh.
+- Cả hai nằm trong menu chuột phải ở biểu tượng, cần mật khẩu quản trị.

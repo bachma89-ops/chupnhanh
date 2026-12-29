@@ -1,5 +1,4 @@
-1.7.0
-afc906fcb4979300068d2f4af707bd3e81c93ab3e35ac4568b6d0935431f7a44
-- Dọn dẹp máy tính: tìm file rác, tìm file giống hệt nhau, chuyển bản thừa (hoàn tác được) hoặc gộp mỗi file một bản.
-- Tìm file đã bị xóa: chọn ổ cứng, USB hoặc thẻ nhớ; quét nhanh, quét sâu, ghép ảnh và video bị phân mảnh, xem trước ảnh.
-- Cả hai nằm trong menu chuột phải ở biểu tượng, cần mật khẩu quản trị.
+1.8.0
+cc1d7b5ac7d2f4201b0197b43852a4ef20c62f99746c8f7c75ef3e8327328d70
+- Trò chuyện có ba mục: Chung, Riêng bố, Riêng mẹ. Con viết ở mục nào thì chỉ người ở mục đó nhận.
+- Bố mẹ nhắn thường là nói riêng với con. Mở đầu bằng "Chung:" thì cả nhà cùng đọc.

@@ -1,4 +1,4 @@
-1.8.0
-cc1d7b5ac7d2f4201b0197b43852a4ef20c62f99746c8f7c75ef3e8327328d70
-- Trò chuyện có ba mục: Chung, Riêng bố, Riêng mẹ. Con viết ở mục nào thì chỉ người ở mục đó nhận.
-- Bố mẹ nhắn thường là nói riêng với con. Mở đầu bằng "Chung:" thì cả nhà cùng đọc.
+1.8.1
+a839a6006a7d2f112080d7d765e52cc44c5931a00b40b25bf7b19c6ee7e5dcd3
+- Tìm file đã xóa: sửa lỗi báo "Còn nguyên" cho file thật ra đã hỏng. Giờ mở thử từng file rồi mới kết luận.
+- Ảnh JPG hỏng một phần vẫn mở được, chỗ mất được lấp màu trơn.
